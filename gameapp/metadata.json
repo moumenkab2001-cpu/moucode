@@ -1,0 +1,5 @@
+{
+  "name": "moucode - Digital Message Encoder",
+  "description": "An innovative tool to convert text into sequential numeric digital codes based on character values, facilitating simple and fun encrypted message sharing.",
+  "requestFramePermissions": []
+}
